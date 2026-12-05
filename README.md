@@ -1,4 +1,4 @@
-# to-do-list
+
 # To Do List
 
 A menu-driven command-line program built with Python and MySQL to manage daily tasks.
