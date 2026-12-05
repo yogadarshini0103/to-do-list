@@ -1,18 +1,15 @@
-# TO DO LIST - Python + MySQL
+# TO DO LIST
 import mysql.connector as ms
 
-# connect to the database once
 db = ms.connect(host='localhost', user='root', passwd='your_password_here', database='to_do_list')
 mc = db.cursor()
 
 
-# helper to print one task row
 def show(row):
     no, name, date, deadline, status = row
     print(no, ':', name, ':', date, ':', deadline, ':', status)
 
 
-# helper to print many rows
 def show_all(rows, empty_msg):
     if len(rows) == 0:
         print(empty_msg)
